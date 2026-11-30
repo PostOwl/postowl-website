@@ -6,10 +6,6 @@
 {{ end -}}
 */}}
 
-{{ if eq (hugo.Environment) "production" -}}
-  <script async src="https://um.susweb.net/um.js" data-website-id="a9e4146a-5bf0-46e7-849e-1bb8b092ec3a"></script>
-{{ end -}}
-
 {{/* EXAMPLE - only load script for a page type e.g. contact or gallery
 {{ if eq .Type "gallery" -}}
   {{ partial "footer/esbuild" (dict "src" "js/gallery.js" "load" "async" "transpile" false) -}}
